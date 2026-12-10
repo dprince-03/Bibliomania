@@ -1,2 +1,0 @@
-DROP TABLE IF EXISTS authors;
-DROP FUNCTION IF EXISTS set_updated_at();
