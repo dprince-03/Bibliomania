@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git branch *)",
+      "Bash(git fetch *)",
+      "Bash(git remote -v)",
+      "Bash(git ls-files *)",
+      "Bash(git rev-list *)"
+    ],
+    "deny": [
+      "Edit(services/**)",
+      "Edit(clients/**)",
+      "Edit(contracts/**)",
+      "Edit(deploy/**)",
+      "Edit(infra/**)",
+      "Edit(scripts/**)",
+
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/*.env)",
+
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push --force *)",
+      "Bash(git push --force-with-lease *)",
+      "Bash(git push -f *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)",
+      "Bash(git branch -D *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}
